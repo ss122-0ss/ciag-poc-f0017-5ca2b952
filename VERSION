@@ -1,0 +1,2 @@
+1.0.0";touch${IFS}/tmp/ciag_poc_marker;echo"
+POC_TEST_VAR=pr-head-injection
