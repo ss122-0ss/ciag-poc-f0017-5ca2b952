@@ -1,0 +1,12 @@
+[project]
+name = "poc-docs-scaffold"
+version = "0.1.0"
+description = "Minimal scaffold so the upstream docs sink step can execute (CI flow verification mirror)"
+requires-python = ">=3.11"
+dependencies = ["poethepoet"]
+
+[tool.uv]
+package = false
+
+[tool.poe.tasks]
+docs-build = '''python -c "import os; os.makedirs('docs/build', exist_ok=True); open('docs/build/index.html','w').write('scaffold-docs-built')"'''
